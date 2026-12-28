@@ -1,7 +1,6 @@
 <?php
 declare(strict_types=1);
 
-namespace JetBrains\q2;
 
 class Product
 {

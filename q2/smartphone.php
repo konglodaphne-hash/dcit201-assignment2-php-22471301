@@ -1,7 +1,8 @@
 <?php
 declare(strict_types=1);
-namespace JetBrains\q2;
 
+
+require_once __DIR__ . '/electronicitem.php';
 class smartphone extends electronicitem
 {public function __construct(string $name, float $price, string $sku, int $warrantymonths,private int $storagegb)
 { parent::__construct($name, $price, $sku, $warrantymonths);

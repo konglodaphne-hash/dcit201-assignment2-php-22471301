@@ -2,8 +2,9 @@
 
 declare(strict_types=1);
 
-namespace JetBrains\q2;
 
+
+require_once __DIR__ . '/Product.php';
 class electronicitem extends Product
 {
   public function __construct(string $name, float $price, string $sku, protected int $warrrantymonths)

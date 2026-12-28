@@ -1,6 +1,5 @@
 <?php
 declare(strict_types=1);
-namespace JetBrains\q2;
 
 require_once __DIR__ . '/fooditem.php';
 require_once __DIR__ . '/electronicitem.php';
